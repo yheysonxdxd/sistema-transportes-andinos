@@ -1,0 +1,24 @@
+# Python / Django
+venv/
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+*.sqlite3
+
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+android/.gradle/
+android/local.properties
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
