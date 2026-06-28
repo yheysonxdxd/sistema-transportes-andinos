@@ -1,0 +1,25 @@
+FRONTEND TRANSPORTES COMO SALES_MOVIL
+
+1. Abrir esta carpeta completa en Android Studio.
+2. Ejecutar: flutter pub get
+3. Primero arrancar el backend Django en Visual Studio Code:
+   python manage.py runserver 0.0.0.0:3001
+4. Ejecutar la app:
+   flutter run
+
+IMPORTANTE:
+- La app usa http://10.0.2.2:3001 porque Android Emulator no reconoce localhost de tu PC.
+- Si usas celular físico, cambia la IP en lib/config/app_config.dart por la IP de tu computadora.
+
+Módulos incluidos:
+- Login
+- Inicio con menú lateral
+- Buscar viajes
+- Selección de asiento
+- Pago simulado
+- Rutas
+- Buses
+- Viajes
+- Reservas
+- Pagos
+- Historial local con SQLite

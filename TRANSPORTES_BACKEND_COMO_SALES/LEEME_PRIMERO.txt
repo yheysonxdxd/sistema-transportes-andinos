@@ -1,0 +1,15 @@
+Este ZIP contiene un backend de TRANSPORTES con estructura similar a sales_api-main.
+
+Abre en Visual Studio Code la carpeta:
+BACKEND_TRANSPORTES_DJANGO
+
+Comandos:
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python manage.py makemigrations usuario ruta bus viaje reserva pago
+python manage.py migrate
+python manage.py seed_transportes
+python manage.py runserver 0.0.0.0:3001
+
+Luego abre tu frontend en Android Studio. Como el frontend usa 10.0.2.2:3001, debe funcionar con este backend arrancado en puerto 3001.

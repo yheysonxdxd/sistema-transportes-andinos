@@ -1,0 +1,24 @@
+BACKEND DE TRANSPORTES TIPO sales_api-main
+
+1) Abre esta carpeta en Visual Studio Code:
+   BACKEND_TRANSPORTES_DJANGO
+
+2) Instala:
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+
+3) Crea tablas y datos:
+   python manage.py makemigrations usuario ruta bus viaje reserva pago
+   python manage.py migrate
+   python manage.py seed_transportes
+
+4) Arranca en puerto 3001:
+   python manage.py runserver 0.0.0.0:3001
+
+Usuario de prueba:
+admin@transportes.com
+123456
+
+Así el frontend Android/Flutter podrá conectarse con:
+10.0.2.2:3001

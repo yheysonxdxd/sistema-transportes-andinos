@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: transportes_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: transportes_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - transportes_pgdata:/var/lib/postgresql/data
+
+volumes:
+  transportes_pgdata:
